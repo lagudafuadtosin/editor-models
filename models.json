@@ -686,6 +686,20 @@
           "sha256": "4712800584b2d77c2f9e620bf29523e2b20b62f65ade5011ee01780e2b0ea5d3"
         }
       }
+    },
+    "captions-small": {
+      "version": 1,
+      "folder": "ggerganov/whisper.cpp",
+      "release": "captions-small-v1",
+      "source": "https://huggingface.co/ggerganov/whisper.cpp/tree/5359861c739e955e79d9a303bcbc70fb988958b1",
+      "licence": "licences/captions-small.txt",
+      "files": {
+        "ggml-small.bin": {
+          "asset": "ggml-small.bin",
+          "size": 487601967,
+          "sha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b"
+        }
+      }
     }
   }
 }
